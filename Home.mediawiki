@@ -1,0 +1,164 @@
+Welcome to the angular-multi-step wiki!
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<ol>
+<li>Student Information:</li>
+</ol>
+<p>&nbsp;</p>
+<p><strong>First Name:</strong> {Text Box} {Mandatory Field}</p>
+<p><strong>Middle Name:</strong> {Text Box} {Optional}</p>
+<p><strong>Last Name:</strong> {Text Box} {Mandatory Field}</p>
+<p><strong>Gender: {</strong>Radio Button} i. Male ii. Female iii. Other&rsquo;s {Mandatory Field}</p>
+<p><strong>Date of Birth:</strong> DD/MM/YYYY {Cannot be future date} {Mandatory Field}</p>
+<p><strong>Blood Group:</strong> {Drop Down} List of Blood Groups &nbsp;{Mandatory Field}</p>
+<p><strong>Religion:</strong> {Dropdown} i. Hinduism ii. Muslim iii. Christian {Mandatory Field}</p>
+<p><strong>Caste:</strong> {Text Box} {Mandatory Field}</p>
+<p><strong>Nationality:</strong> { Dropdown } {Mandatory Field}</p>
+<p><strong>Aadhar No.</strong> {Number Box} {Mandatory Field} {12 Digit Validation}</p>
+<p><strong>Community:</strong> {Radio Button} {Mandatory Field} i. SC ii. ST iii. OBC iv. General v. EWS</p>
+<p><strong>Languages Known:</strong> {Text Box} {Optional Field} {Text Box can be added as needed}</p>
+<p><strong>Mother Tongue:</strong> {Text Box} {Optional Field}</p>
+<p><strong>Residential Address: </strong>{Text Box} {Mandatory Field}</p>
+<p><strong>Correspondence Address: </strong>{Text Box} {Mandatory Field}</p>
+<p><strong>Guardian&rsquo;s Mobile Number </strong>{Number Box} {Mandatory Field} {Mobile Number Validation}</p>
+<p><strong>Father&rsquo;s Mobile Number: </strong>{Text Box} {Optional Field} {Mobile Number Validation}</p>
+<p><strong>Mother&rsquo;s Mobile Number: </strong>{Text Box} {Optional Field} {Mobile Number Validation}</p>
+<p><strong>Preferred Mobile Number for School Communications: </strong>{Number Box} {Mandatory Field} {Mobile Number Validation}</p>
+<p><strong>Preferred Email ID for School Communications: </strong>{Email Box} {Mandatory Field} {Email Validation}</p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Emergency Contact Person Details:</strong></p>
+<ol>
+<li><strong>i.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Name: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>ii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Contact Number: </strong>{Number Box} {Mandatory Field} {Mobile Number Validation}</li>
+<li><strong>iii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Email ID </strong>{Email Box} {Optional Field} {Mobile Number Validation}</li>
+<li><strong>iv.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Relationship: </strong>{Text Box} {Mandatory Field}</li>
+</ol>
+<p>&nbsp;</p>
+<p><strong>Save and next</strong></p>
+<p>&nbsp;</p>
+<ol>
+<li><strong>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Parent Information:</strong></li>
+</ol>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Father&rsquo;s Details:</strong></p>
+<ol>
+<li><strong>i.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Name: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>ii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Age: </strong>{Number Box} {Optional Field} {Number between 21 to 110}</li>
+<li><strong>iii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Aadhar No.: </strong>{Number Box} {Mandatory Field}</li>
+<li><strong>iv.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Nationality: </strong>{Dropdown} {Mandatory Field}</li>
+<li><strong>v.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Educational Qualifications: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>vi.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Occupation: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>vii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Designation: </strong>{Text Box} {Optional Field}</li>
+<li><strong>viii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Office Address: </strong>{Text Box} {Optional Field}</li>
+<li><strong>ix.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Mobile Number: </strong>{Number Box} {Mandatory Field} {Mobile Number Validation}</li>
+<li><strong>x.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Email Address: </strong>{Optional} {Email Id Validation}</li>
+<li><strong>xi.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Annual Income: </strong>{Drop Down containing range of Income} {Mandatory Field} {Range}</li>
+</ol>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Mother&rsquo;s Details:</strong></p>
+<ol>
+<li><strong>i.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Name: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>ii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Age: </strong>{Text Box} {Optional Field} {Number between 21-100}</li>
+<li><strong>iii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Aadhar No.: </strong>{Number Box} {Mandatory Field}</li>
+<li><strong>iv.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Nationality: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>v.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Educational Qualifications: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>vi.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Occupation: </strong>{Text Box} {Mandatory Field}</li>
+<li><strong>vii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Designation: </strong>{Text Box} {Optional Field}</li>
+<li><strong>viii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Office Address: </strong>{Text Box} {Optional Field}</li>
+<li><strong>ix.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Mobile Number: </strong>{Number Box} {Mandatory Field} {Mobile Number Validation}</li>
+<li><strong>x.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Email Address: </strong>{Optional} {Email Id Validation}</li>
+<li><strong>xii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Annual Income: </strong>{Drop Down containing range of Income} {Mandatory Field}</li>
+</ol>
+<p>{Like 0-10000, 10001-50000}</p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Details of Siblings:</strong></p>
+<p><strong>Name: </strong>{Text Box} {Optional Field} {Mobile Number Validation}</p>
+<p><strong>Institution Name: </strong>{Text Box} {Optional Field} {Mobile Number Validation}</p>
+<p><strong>Standard: </strong>{Text Box} {Optional Field} {Mobile Number Validation}</p>
+<p><strong>Save and next</strong></p>
+<p><strong>&nbsp;</strong></p>
+<ol>
+<li><strong>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Previous Study Details:</strong></li>
+</ol>
+<table border="1" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top" width="76">
+<p><strong>Year</strong></p>
+</td>
+<td valign="top" width="68">
+<p><strong>School</strong></p>
+</td>
+<td valign="top" width="76">
+<p><strong>Affiliated Board</strong></p>
+</td>
+<td valign="top" width="74">
+<p><strong>Standard</strong></p>
+</td>
+<td valign="top" width="103">
+<p><strong>Grade/Marks Obtained in Final Exam</strong></p>
+</td>
+<td valign="top" width="56">
+<p><strong>Total Marks</strong></p>
+</td>
+<td valign="top" width="64">
+<p><strong>Reason for Leaving</strong></p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="76">
+<p>{Text Box}YYYY</p>
+</td>
+<td valign="top" width="68">
+<p>{Text Box}</p>
+</td>
+<td valign="top" width="76">
+<p>{Text Box}</p>
+</td>
+<td valign="top" width="74">
+<p>{Text Box}</p>
+</td>
+<td valign="top" width="103">
+<p>{Text Box}</p>
+</td>
+<td valign="top" width="56">
+<p>{Text Box}</p>
+</td>
+<td valign="top" width="64">
+<p>{Text Box}</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>&nbsp;</strong></p>
+<ol>
+<li><strong>4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Enclosures </strong><ol>
+<li><strong>i.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Birth Certificate: </strong>image formats/PDF&nbsp; {Mandatory Field}</li>
+<li><strong>ii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Transfer Certificate (if applicable) </strong>image formats/PDF {Optional}</li>
+<li><strong>iii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Last 3 years Progress Report Card </strong>image formats/PDF {Optional}</li>
+<li><strong>iv.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Blood Group Report </strong>image formats/PDF {Mandatory Field}</li>
+<li><strong>v.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Students Passport Size Photo </strong>image formats {Mandatory Field}</li>
+<li><strong>vi.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Father&rsquo;s Passport Size Photo </strong>image formats {Optional}</li>
+<li><strong>vii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Mother&rsquo;s Passport Size Photo </strong>image formats {Optional}</li>
+<li><strong>viii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Guardian&rsquo;s Passport Size Photo </strong>image formats {Mandatory Field}</li>
+<li><strong>ix.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Aadhar Card Scan Copy-Student&rsquo;s </strong>image formats/PDF {Mandatory Field}</li>
+<li><strong>x.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Aadhar Card Scan Copy-Father&rsquo;s </strong>image formats/PDF {Optional}</li>
+<li><strong>xi.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Aadhar Card Scan Copy-Mother&rsquo;s </strong>image formats/PDF {Optional}</li>
+<li><strong>xii.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>SC/ST/OBC/EWS Certificates </strong>{Optional}</li>
+</ol></li>
+</ol>
+<p><strong>SUBMIT button</strong></p>
+<p><strong>&nbsp;</strong></p>
+<ol>
+<li><strong>5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Confirm Details</strong></li>
+</ol>
+<p><strong>Read-Only View of all Fields</strong></p>
+<p><strong>Confirm &amp; Submit </strong>{Pop-Up with warning for Confirmation} {Button Proceeds to payment}</p>
+<p><strong>Revise &amp; Edit </strong>{Section Wise Revision}</p>
+<p><strong>&nbsp;</strong></p>
+<ol>
+<li><strong>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong><strong>Payment Page</strong></li>
+</ol>
+<p><strong>Redirect to Payment Partner for Application Fee</strong></p>
+<p><strong>Post Successful Payment Send Acknowledgement </strong></p>
+<p>&nbsp;</p>
